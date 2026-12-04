@@ -1,89 +1,78 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=ENIGMA%20LABS&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=80&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=YAKSH%20KUNDU&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=B.Tech%20CSE%20(AI%2FML)%20%7C%20Python%20&descAlignY=62&descSize=16&color=gradient" width="100%" alt="Yaksh Kundu banner" />
+</p>
+ 
+<p align="center">
+  <a href="https://github.com/yakkixd"><img src="https://img.shields.io/badge/GitHub-yakkixd-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/yaksh-kundu-839b03384/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yakshkundu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+ 
+<p align="center">
+  <b>B.Tech CSE (AI &amp; ML) · Gurugram, India · Open to internships, Summer 2027</b>
+</p>
+ 
+---
+ 
+## About me
+ 
+I'm a Computer Science undergraduate specializing in AI and ML. I build Python projects around data, computer vision and geospatial analysis, and I'm currently moving from analysis scripts to trained, evaluated models.
+ 
+## Currently working on
+ 
+- Upgrading **UrbanSight AI** with a trained land-cover classification model on Sentinel-2 imagery
+- Learning PyTorch and scikit-learn through hands-on projects
+- Contributing to open-source Python / ML repositories
+ 
+---
+<br>
+<br>
+<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yakkixd&" alt="yakkixd" /></p>
+ 
+## Featured projects
+ 
+<h3>
+  <img src="https://cdn.simpleicons.org/googlehome/white" height="15" />
+  <a href="https://github.com/yakkixd/Examina">Examina</a>
+</h3>
+Geospatial analytics dashboard that monitors urban expansion and vegetation loss across Indian districts, using Sentinel-2 imagery, NDVI/NDBI spectral indices and an interactive Streamlit map.
 
-###
+Python · GeoPandas · Rasterio · Streamlit
+ 
+<h3>
+  <img src="https://cdn.simpleicons.org/gitbook/white" height="15" />
+  <a href="https://github.com/yakkixd/Examina">Examina</a>
+</h3>
+An exam-focused educational platform designed to streamline exam preparation and deliver a structured learning experience through technology.
 
-# 📝 About Me
-<div align="center">
-  <img src="https://discord-readme-badge.vercel.app/api?id=712273643169644625" alt="My Discord" />
-</div>
-</a>
-
-+ 🐱 YakkixD
-+ 👨‍💻 Currently working on 2 projects
-+ ✏️ Likes gaming & coding
-+ 🔭 Trying to learn new things everyday
-+ 💥 Research enthusiast
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="60" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="60" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="60" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="60" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="60" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="60" alt="selenium logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="60" alt="sqlalchemy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="60" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="60" alt="threejs logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=88cc14&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="tryhackme logo"  />
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yakkixd/yakkixd/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yakkixd/yakkixd/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/yakkixd/yakkixd/output/pacman-contribution-graph.svg">
-</picture>
-
-# 📜 My Stats
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=yakkixd&theme=discord_old_blurple)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yakkixd&theme=discord_old_blurple)
+Python · React · TypeScript · MySQL
+ 
+---
+ 
+## Tech stack
+ 
+**Languages**
+ 
+<img src="https://skillicons.dev/icons?i=py,js,nodejs,express,fastapi,react" alt="Python, JavaScript, HTML, CSS" />
+ 
+**Data and ML**
+ 
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="Pandas, NumPy" /><a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="60" height="60"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="60" height="60"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="60" height="60"/> </a>
+ 
+*Learning:* scikit-learn, PyTorch
+ 
+**Backend and databases**
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql,sqlite" alt="Node.js, MongoDB, MySQL, SQLite" />
+ 
+**Tools**
+ 
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,linux,opencv" alt="Git, GitHub, Linux" />
+ 
+---
+ 
+## Contact
+ 
+I'm open to internships in machine learning, data science and python development(remote, or on-site in Gurugram / Delhi NCR).
+Reach me on [LinkedIn](https://www.linkedin.com/in/yaksh-kundu-839b03384/) or by [email](mailto:yakshkundu@gmail.com).
+ 
