@@ -33,7 +33,7 @@ I'm a Computer Science undergraduate specializing in AI and ML. I build Python p
  
 <h3>
   <img src="https://cdn.simpleicons.org/googlehome/white" height="15" />
-  <a href="https://github.com/yakkixd/Examina">Examina</a>
+  <a href="https://github.com/yakkixd/Examina">UrbanSight AI</a>
 </h3>
 Geospatial analytics dashboard that monitors urban expansion and vegetation loss across Indian districts, using Sentinel-2 imagery, NDVI/NDBI spectral indices and an interactive Streamlit map.
 
